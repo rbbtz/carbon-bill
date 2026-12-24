@@ -1,0 +1,17 @@
+{
+  "count": 24206,
+  "over24": 2610,
+  "over30": 15520,
+  "median": 19814,
+  "types": [
+    ["Multifamily Housing", 17957, 11583],
+    ["Office", 2055, 1124],
+    ["Hotel", 676, 411],
+    ["K-12 School", 409, 273],
+    ["Non-Refrigerated Warehouse", 350, 271],
+    ["Manufacturing/Industrial Plant", 253, 201],
+    ["Retail Store", 251, 181],
+    ["Self-Storage Facility", 199, 112],
+    ["Senior Care Community", 158, 105]
+  ]
+}
