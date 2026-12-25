@@ -192,7 +192,7 @@ function Finder({ ix, failed, onPick, now }: { ix: Index | null; failed: boolean
   );
 }
 
-/** Each window is a fixed amount of carbon. Lights over the limit turn red. */
+/** Each window is a fixed amount of carbon. Lights over the limit turn coral. */
 function Facade({ tons: t, cap, before }: { tons: number; cap: number; before: number }) {
   const most = Math.max(before, cap);
   const each = perWindow(most);
@@ -217,7 +217,7 @@ function Facade({ tons: t, cap, before }: { tons: number; cap: number; before: n
   return (
     <figure className="facade">
       <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label} preserveAspectRatio="xMidYMax meet">
-        <rect width={w} height={h} fill="#000" />
+        <rect width={w} height={h} fill="#253122" />
         {panes.map((p) => (
           <rect key={`${p.x}-${p.y}`} className={p.kind} x={p.x} y={p.y} width={s} height={s} />
         ))}

@@ -6,7 +6,7 @@
 
 [![Test and publish](https://github.com/rbbtz/carbon-bill/actions/workflows/deploy.yml/badge.svg)](https://github.com/rbbtz/carbon-bill/actions/workflows/deploy.yml)
 
-![A black building with yellow and red windows beside the headline $720,910 a year](public/screenshot.png)
+![A dark building with pale yellow and coral windows beside the headline $720,910 a year](public/screenshot.png)
 
 ## The problem
 
@@ -43,7 +43,9 @@ This leaves out city-owned buildings that I could identify. It assumes the main 
 
 ## How the design works
 
-Carbon is the light in the windows. Each window is a fixed number of tons. Yellow is allowed, red is over the limit, and a plan turns windows off one by one.
+Carbon is the light in the windows. Each window is a fixed number of tons. Pale yellow is allowed, coral is over the limit, and a plan turns windows off one by one.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## How I checked it
 
